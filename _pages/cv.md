@@ -11,9 +11,6 @@ redirect_from:
 
 Education
 ======
-- **PhD Candidate in Bioinformatics**, *Centre for Individualised Infection Medicine (CiiM), a joint institution of the Helmholtz Centre for Infection Research (HZI) and Hannover Medical School (MHH)*, Hannover, Germany  
-  2026 – Present
-
 - **M.S. in Systems Biomedicine (Immunology)**, *Peking University*, Beijing, China  
   GPA: 3.24 / 4.00 (2023 - 2026)
 
