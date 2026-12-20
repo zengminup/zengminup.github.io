@@ -9,7 +9,7 @@ redirect_from:
 
 **Welcome To My Academic Homepage**
 
-I have completed my Master’s degree in **Immunology** at **Peking University**.
+I have completed my Master’s degree in **Systems Biomedicine** at **Peking University**.
 
 My Master's thesis focused on **"Interleukin-18-Mediated Intestinal Immune Responses in Chronic Intestinal Inflammation"**, investigating the immunological mechanisms underlying chronic intestinal inflammation. My Master's thesis investigated the role of **Interleukin-18 (IL-18) in chronic intestinal inflammation**, integrating **DSS-induced mouse colitis models, flow cytometry, and multi-omics approaches**, including bulk and single-cell RNA-seq, ATAC-seq, and spatial transcriptomics. The study explored IL-18-mediated immune regulation, identified **ILC3 cells as key IL-18-responsive populations**, and investigated epithelial–immune cell interactions and chromatin accessibility remodeling during intestinal inflammation.
 
